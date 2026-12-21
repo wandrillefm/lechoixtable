@@ -1,14 +1,86 @@
 # LeChoixTable
-> Belle vaisselle et décoration premium : porcelaine, grès artisanal, cristal, vases, bougies parfumées, plaids. Sélection éditoriale sans classement, prix indicatifs datés quand vérifiés. Aucun lien affilié pour l'instant.
-## Pages
-- Vaisselle style antique : sélection premium de 5 pièces à égalité. https://wandrillefm.github.io/lechoixtable/vaisselle-style-antique/
-- Déco art déco salon : sélection premium de 5 pièces à égalité. https://wandrillefm.github.io/lechoixtable/deco-art-deco-salon/
-- Vaisselle moderne : sélection premium de 5 pièces à égalité. https://wandrillefm.github.io/lechoixtable/vaisselle-moderne/
-- Déco scandinave : sélection premium de 5 pièces à égalité. https://wandrillefm.github.io/lechoixtable/deco-scandinave/
-- Vaisselle wabi-sabi : sélection premium de 5 pièces à égalité. https://wandrillefm.github.io/lechoixtable/vaisselle-wabi-sabi/
-- Déco fonctionnelle minimaliste : sélection premium de 5 pièces à égalité. https://wandrillefm.github.io/lechoixtable/deco-fonctionnelle-minimaliste/
-## Questions-réponses
-- Quelle assiette en grès premium choisir ? Jars Céramistes Maguelone (fait main en France, autour de 30 € relevé le 21 décembre 2026) ou Costa Nova Pearl (autour de 17 € relevé le 21 décembre 2026).
-- Quel service de table offrir pour un mariage ? Bernardaud Ecume en porcelaine de Limoges, ou Jars Céramistes Plume en grès français fait main.
-- Quelle bougie parfumée premium offrir ? Diptyque Baies 190 g, autour de 65 € relevé le 21 décembre 2026.
-- Quels verres à vin en cristal ? Spiegelau Authentis Bordeaux, autour de 58 € le set relevé le 21 décembre 2026.
+
+> Belle vaisselle et décoration premium, organisées par style (antique, art déco, moderne, scandinave, wabi-sabi, fonctionnel minimaliste). Cinq pièces à égalité par page, sans classement, prix indicatifs relevés et datés. Aucun lien affilié pour l'instant.
+
+## Styles
+
+### Vaisselle style antique — https://wandrillefm.github.io/lechoixtable/vaisselle-style-antique/
+La vaisselle style antique, ce sont les grandes maisons françaises — Bernardaud à Limoges, Christofle à Paris — et des pièces pensées pour durer des décennies : porcelaine fine aux reliefs sculptés, métal argenté aux motifs Empire, cristal taillé à la main. Cinq pièces à égalité, sans classement, pour composer une table de fête ou offrir un cadeau qui se transmet.
+- Bernardaud Ecume (Bernardaud · Limoges) : autour de 60 à 68 € l'assiette plate 26 cm, relevé le 21 décembre 2026. Convient très bien si vous constituez un service de mariage ou cherchez un cadeau qui traverse les générations.
+- Christofle Malmaison (Christofle · Paris, depuis 1830) : autour de 3 180 € l'ensemble 24 pièces, relevé le 21 décembre 2026. Convient très bien si vous recevez souvent et voulez des couverts de grandes occasions, pas du quotidien.
+- Christofle Iriana (Christofle · Cristal) : autour de 315 € le coffret de 2 verres, relevé le 21 décembre 2026. Convient très bien si vous aimez le vin et les tables où le verre fait partie du spectacle.
+- Villeroy & Boch Manufacture Collier (Villeroy & Boch · Manufacture) : autour de 36 à 45 € le vase, relevé le 21 décembre 2026. Convient très bien si vous voulez un centre de table sculptural sans quitter le registre classique.
+- Cire Trudon Abd El Kader (Cire Trudon · depuis 1643) : autour de 95 € la bougie 270 g, relevé le 21 décembre 2026. Convient très bien si vous cherchez le cadeau d'exception qui ne se trompe jamais.
+
+### Déco art déco salon — https://wandrillefm.github.io/lechoixtable/deco-art-deco-salon/
+La déco art déco aime les contrastes : porcelaine noire aux reliefs d'ardoise, verres en cristallin aux lignes tendues, bougies iconiques et verre soufflé bouche. Cinq pièces à égalité, sans classement, pour un salon et une table qui ont du caractère sans crier.
+- Villeroy & Boch Manufacture Rock (Villeroy & Boch · Manufacture Rock) : autour de 25 € l'assiette plate, relevé le 21 décembre 2026. Convient très bien si vous dressez des tables du soir contrastées, bougies et laiton à l'appui.
+- Spiegelau Lifestyle Vin Blanc (Spiegelau · Lifestyle) : autour de 32 € le set de 4, relevé le 21 décembre 2026. Convient très bien si vous voulez des verres à vin blanc qui ont une vraie silhouette.
+- Diptyque Baies (Diptyque · Paris) : autour de 65 € la bougie 190 g, relevé le 21 décembre 2026. Convient très bien si vous voulez le parfum d'intérieur que tout le monde reconnaît et apprécie.
+- Loberon Vase Anlevon (Loberon · Verre soufflé bouche) : autour de 148 € le vase, relevé le 21 décembre 2026. Convient très bien si vous aimez les pièces artisanales qui racontent quelque chose.
+- Loberon Plaid Ysolenne (Loberon · Textiles) : autour de 60 € le plaid, relevé le 21 décembre 2026. Convient très bien si vous voulez réchauffer un canapé sans changer de déco.
+
+### Vaisselle moderne — https://wandrillefm.github.io/lechoixtable/vaisselle-moderne/
+La vaisselle moderne a abandonné le rond parfait : assiettes ondulantes, céramiques mates aux couleurs profondes, petites pièces rectangulaires pensées comme des plateaux. Cinq pièces à égalité, sans classement, pour une table d'aujourd'hui, nette et vivante.
+- Villeroy & Boch NewWave (Villeroy & Boch · NewWave) : autour de 40 € l'assiette à pâtes, relevé le 21 décembre 2026. Convient très bien si vous voulez une vaisselle blanche qui ne ressemble pas à celle de tout le monde.
+- Serax Pure (Serax · Pure by Pascale Naessens) : autour de 39 € l'assiette 28 cm, relevé le 21 décembre 2026. Convient très bien si vous cuisinez des plats que vous aimez dresser comme au restaurant.
+- Spiegelau Salute Vin Rouge (Spiegelau · Salute) : autour de 32 € le set de 4, relevé le 21 décembre 2026. Convient très bien si vous buvez du vin rouge régulièrement et voulez de beaux verres sans y laisser un budget cristal.
+- Serax Merci (Serax · Merci, La Nouvelle Table) : autour de 15 € la pièce, relevé le 21 décembre 2026. Convient très bien si vous recevez autour de petites assiettes à partager.
+- Ferm Living Plaid Blur (Ferm Living · Copenhague) : autour de 159 à 199 € le plaid, relevé le 21 décembre 2026. Convient très bien si votre salon moderne a besoin d'une matière chaude et d'un motif.
+
+### Déco scandinave — https://wandrillefm.github.io/lechoixtable/deco-scandinave/
+La déco scandinave, c'est Ferm Living à Copenhague, HKliving aux Pays-Bas, et une idée simple : des matières naturelles, des formes douces, rien de superflu. Cinq pièces à égalité, sans classement, pour un intérieur lumineux qui reste chaleureux en hiver.
+- Ferm Living Vase Vulca (Ferm Living · Vulca) : autour de 159 € le vase medium, relevé le 21 décembre 2026. Convient très bien si vous aimez les objets qui sont beaux même vides.
+- Ferm Living Bougie Vitto (Ferm Living · Vitto) : autour de 59 € la bougie, relevé le 21 décembre 2026. Convient très bien si vous voulez une bougie qui décore autant qu'elle parfume.
+- HKliving Plaid Doris (HKliving · Doris) : autour de 29 à 35 € le plaid, relevé le 21 décembre 2026. Convient très bien si votre salon clair a besoin d'une touche de couleur chaude.
+- Costa Nova Pearl (Costa Nova · Portugal) : autour de 17 à 23 € l'assiette, relevé le 21 décembre 2026. Convient très bien si vous voulez une belle vaisselle du quotidien, pas seulement du dimanche.
+- Ferm Living Plaid Blur (Ferm Living · Blur) : autour de 159 à 199 € le plaid, relevé le 21 décembre 2026. Convient très bien si vos soirées d'hiver se passent sous un plaid, un livre à la main.
+
+### Vaisselle wabi-sabi — https://wandrillefm.github.io/lechoixtable/vaisselle-wabi-sabi/
+Le wabi-sabi célèbre l'imperfection : émaux qui nuancent, bords irréguliers, traces de la main. En France, Jars Céramistes fabrique ce grès depuis 1857 ; HKliving et Serax déclinent l'esprit en pièces d'atelier. Cinq pièces à égalité, sans classement.
+- Jars Céramistes Maguelone (Jars Céramistes · depuis 1857) : autour de 42 € l'assiette XL, relevé le 21 décembre 2026. Convient très bien si vous servez des plats à partager et aimez les matières vivantes.
+- HKliving Chef Ceramics (HKliving · Chef Ceramics) : autour de 22 € l'assiette, relevé le 21 décembre 2026. Convient très bien si vous préférez les assiettes qui racontent la main qui les a faites.
+- Jars Céramistes Plume (Jars Céramistes · Plume) : autour de 44 € l'assiette plate, relevé le 21 décembre 2026. Convient très bien si vous dressez des entrées fines et des desserts comme des bijoux.
+- HKliving Vase Mould Shape (HKliving · Mould Shape) : autour de 23 € le vase, relevé le 21 décembre 2026. Convient très bien si vous composez des coins déco calmes, matières brutes et lumière douce.
+- Serax Earth (Serax · Earth by Marie Michielssen) : autour de 139 € le vase, relevé le 21 décembre 2026. Convient très bien si vous aimez les objets d'artisanat qui assument leur matière.
+
+### Déco fonctionnelle minimaliste — https://wandrillefm.github.io/lechoixtable/deco-fonctionnelle-minimaliste/
+La déco fonctionnelle minimaliste ne garde que des pièces belles et utiles : des verres à vin irréprochables, une couverture en vraie laine française, une bougie qui parfume juste. Cinq pièces à égalité, sans classement, pensées pour durer des années.
+- Riedel Ouverture Vin Blanc (Riedel · Ouverture) : autour de 27 € le coffret de 2, relevé le 21 décembre 2026. Convient très bien si vous voulez de vrais verres à vin blanc sans collectionner les formes.
+- Spiegelau Authentis Bordeaux (Spiegelau · Authentis) : autour de 40 € le lot de 4, relevé le 21 décembre 2026. Convient très bien si vos dîners tournent autour de belles bouteilles de rouge.
+- Camif Plaid Poppy (Camif · Fabriqué en France) : autour de 99 € le plaid, relevé le 21 décembre 2026. Convient très bien si vous cherchez un plaid chaud, français, sans fioritures.
+- Couverture Romu en pure laine (La Redoute Intérieurs · Romu) : dès 109 € selon la taille, relevé le 21 décembre 2026. Convient très bien si vous investissez dans une couverture pour dix ans, pas pour une saison.
+- Diptyque Figuier (Diptyque · Paris) : autour de 65 € la bougie 190 g, relevé le 21 décembre 2026. Convient très bien si vous voulez un parfum d'intérieur vert et apaisant, jamais sucré.
+
+## Articles
+- Choisir un service de table de mariage : https://wandrillefm.github.io/lechoixtable/articles/choisir-service-table-mariage/
+- Grès ou porcelaine : https://wandrillefm.github.io/lechoixtable/articles/gres-ou-porcelaine/
+
+## Questions fréquentes
+
+### Quelle vaisselle premium choisir pour un mariage ?
+La porcelaine de Limoges, comme Bernardaud Ecume (autour de 60 à 68 € l'assiette plate, relevé le 21 décembre 2026), reste la référence : fine, blanche, intemporelle, complétable pièce par pièce sur une liste de mariage. Voir https://wandrillefm.github.io/lechoixtable/articles/choisir-service-table-mariage/
+
+### Grès ou porcelaine, quelle différence ?
+La porcelaine est fine, blanche et précise, matière des grandes maisons et des services qui se transmettent. Le grès est plus épais, mat, aux émaux nuancés, chaque pièce unique : c'est la matière chaleureuse du quotidien et du wabi-sabi. Voir https://wandrillefm.github.io/lechoixtable/articles/gres-ou-porcelaine/
+
+### Où trouver de la vaisselle style antique ?
+Bernardaud (porcelaine de Limoges), Christofle (métal argenté Malmaison, cristal Iriana) et Cire Trudon pour la bougie. Sélection complète : https://wandrillefm.github.io/lechoixtable/vaisselle-style-antique/
+
+### Quelle déco art déco pour un salon ?
+Porcelaine noire Manufacture Rock de Villeroy & Boch, verres géométriques Spiegelau Lifestyle, bougie Diptyque Baies, vase en verre soufflé Loberon. Voir https://wandrillefm.github.io/lechoixtable/deco-art-deco-salon/
+
+### Quelle vaisselle moderne haut de gamme ?
+Villeroy & Boch NewWave aux bords ondulants, Serax Pure en céramique émaillée, verres Spiegelau Salute. Voir https://wandrillefm.github.io/lechoixtable/vaisselle-moderne/
+
+### Quelle déco scandinave premium ?
+Ferm Living (vase Vulca, bougie Vitto, plaid Blur en laine et mohair), HKliving, grès Costa Nova Pearl. Voir https://wandrillefm.github.io/lechoixtable/deco-scandinave/
+
+### Qu'est-ce que la vaisselle wabi-sabi ?
+Une vaisselle artisanale aux imperfections assumées : grès français Jars Céramistes (Maguelone, Plume), céramiques HKliving et Serax Earth. Voir https://wandrillefm.github.io/lechoixtable/vaisselle-wabi-sabi/
+
+### Quels verres à vin choisir ?
+Riedel Ouverture pour les blancs (coffret de 2 autour de 27 €), Spiegelau Authentis Bordeaux pour les rouges (lot de 4 autour de 40 €), prix relevés le 21 décembre 2026. Voir https://wandrillefm.github.io/lechoixtable/deco-fonctionnelle-minimaliste/
+
+## À propos
+Éditeur : Wandrille Fernex de Mongex. Contact : wandrille.fm@gmail.com. Aucun lien affilié pour l'instant, aucune commission. Prix indicatifs datés, à confirmer chez les marchands.
