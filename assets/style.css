@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#2b2620;background:#fdfbf7;line-height:1.65}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}header.site{padding:44px 0 18px;text-align:center;border-bottom:1px solid #e7ddcd}
+.logo{font-size:2rem;letter-spacing:.04em;color:#2b2620;text-decoration:none}.logo em{color:#8a6d3b;font-style:italic}
+nav.main{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;padding:16px 0;font-family:Helvetica,Arial,sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+nav.main a{color:#6b5d4f;text-decoration:none}nav.main a:hover{color:#8a6d3b}
+.hero{padding:70px 0 40px;text-align:center}.hero h1{font-size:2.6rem;font-weight:normal;line-height:1.2}.hero p{color:#6b5d4f;max-width:640px;margin:18px auto}
+h1{font-weight:normal;font-size:2.2rem}h2{font-weight:normal}.intro{color:#55483a;max-width:720px}
+.row{display:flex;gap:34px;padding:38px 0;border-bottom:1px solid #eee3d2}.ph{flex:0 0 240px;height:240px;background:linear-gradient(145deg,#f3ead9,#e7dcc4);display:flex;align-items:center;justify-content:center;color:#8a6d3b;font-style:italic;text-align:center;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.35rem;font-weight:normal}.card ul{padding-left:18px;color:#55483a}.fit{font-style:italic;color:#6b5d4f}
+.price{font-family:Helvetica,Arial,sans-serif;font-size:.85rem;color:#8a6d3b;letter-spacing:.03em}
+.btn{display:inline-block;margin-top:10px;padding:11px 26px;border:1px solid #2b2620;color:#2b2620;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;background:transparent}
+.btn:hover{background:#2b2620;color:#fdfbf7}.cat{display:block;padding:26px 0;border-bottom:1px solid #eee3d2;color:inherit;text-decoration:none}.cat h3{margin:0;font-weight:normal;font-size:1.4rem}.cat p{color:#6b5d4f;margin:6px 0}
+footer{padding:50px 0;text-align:center;color:#6b5d4f;font-size:.9rem}footer a{color:#6b5d4f;margin:0 10px}
+@media(max-width:640px){body{background:#fff}.row{flex-direction:column;gap:18px}.ph{flex:none;width:100%;height:200px}.hero h1{font-size:2rem}}
